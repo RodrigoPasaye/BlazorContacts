@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Blazor.Contacts.Repositories\Blazor.Contacts.Repositories.csproj" />
+    <ProjectReference Include="..\Blazor.Contacts.Shared\Blazor.Contacts.Shared.csproj" />
+    <ProjectReference Include="..\Blazor.Contacts\Blazor.Contacts.csproj" />
+  </ItemGroup>
+
+</Project>
